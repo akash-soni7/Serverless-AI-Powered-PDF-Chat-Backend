@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# AWS Deployment Package
+package/
+deployment.zip
+
+# Environment Files
+.env
+
+# VS Code
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
